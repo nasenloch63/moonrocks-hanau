@@ -5,7 +5,7 @@
    - Electric Cyan (Logo Globe & "geöffnet"): #22D3EE / #00E5FF
    - Hot Neon Pink (Logo "Moonrock's" Script & "Wir haben"): #F43F9E / #EC4899
    - Subtle Ambient Indigo Depth: #4C1D95
-   Engineered by NASer Solutions (YasinUI Standards)
+   Engineered by Naser Solutions (YasinUI Standards)
    ========================================================================== */
 
 :root {
@@ -1416,14 +1416,47 @@ html[data-theme="light"] .location-map-wrap iframe { filter: none; }
 .footer-credit {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
 }
-.naser-credit {
+.naser-credit-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 13px 6px 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  transition: transform 0.22s var(--ease-spring), border-color 0.22s ease, background-color 0.22s ease;
+}
+html[data-theme="light"] .naser-credit-pill {
+  background: rgba(15, 23, 42, 0.045);
+}
+.naser-credit-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(34, 211, 238, 0.45);
+  background: rgba(34, 211, 238, 0.09);
+}
+.naser-mark-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  flex-shrink: 0;
+}
+.naser-credit-label {
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+}
+.naser-credit-name {
+  font-family: var(--font-display);
+  font-size: 0.86rem;
   font-weight: 700;
   color: var(--ink);
-  transition: color 0.2s ease;
+  letter-spacing: -0.01em;
 }
-.naser-credit:hover { color: var(--cyan); }
+.naser-credit-pill:hover .naser-credit-name {
+  color: var(--cyan);
+}
 
 /* ==========================================================================
    LIGHTBOX, LEGAL MODAL & TOAST

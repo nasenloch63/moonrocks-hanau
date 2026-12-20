@@ -12,4 +12,4 @@ Smoke ’n Chill Lounge (420 friendly), Café, Mini-Pancakes & Gaming Bar in Han
 - **Full-Color Brand Icons:** Crisp real-world full-color PNG icons for Instagram, Google Maps, Google Reviews, and Gaming.
 - **Bilingual (DE / EN):** Spring-animated language switch, interactive Speisekarte tabs, Lightbox gallery, Instagram DM request helper, and full SEO/GEO JSON-LD.
 
-Designed & engineered by [NASer Solutions](https://www.naser-solutions.de/).
+Designed & engineered by [Naser Solutions](https://www.naser-solutions.de/).

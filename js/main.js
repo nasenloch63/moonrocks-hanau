@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Moonrock's Hanau — Interactive Engine (YasinUI / NASer Solutions)
+   Moonrock's Hanau — Interactive Engine (YasinUI / Naser Solutions)
    - Fluid Cyan / Hot-Pink / Cobalt Ambient Canvas
    - Auto-Hiding Header + Scroll Progress Hairline
    - Radial View-Transition Theme Toggle (Dark / Light)
@@ -112,7 +112,7 @@
       'footer.tagline': 'Smoke ’n Chill Lounge · Café · Mini-Pancakes & Gaming<br>Lamboystraße 18, 63452 Hanau',
       'footer.imprint': 'Impressum',
       'footer.privacy': 'Datenschutz',
-      'footer.credit': 'Website designed & engineered by',
+      'footer.credit': 'Website by',
       'toast.copiedAddress': 'Adresse kopiert: Lamboystraße 18, 63452 Hanau',
       'toast.copiedDm': 'Nachricht kopiert — @moonrockshanau wird geöffnet'
     },
@@ -213,7 +213,7 @@
       'footer.tagline': 'Smoke ’n Chill Lounge · Café · Mini Pancakes & Gaming<br>Lamboystraße 18, 63452 Hanau',
       'footer.imprint': 'Imprint',
       'footer.privacy': 'Privacy',
-      'footer.credit': 'Website designed & engineered by',
+      'footer.credit': 'Website by',
       'toast.copiedAddress': 'Address copied: Lamboystraße 18, 63452 Hanau',
       'toast.copiedDm': 'Message copied — opening @moonrockshanau'
     }
@@ -643,7 +643,7 @@
             <h3>Kontakt &amp; Social Media</h3>
             <p>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a><br>Standort: <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer">Google Maps Eintrag</a></p>
             <h3>Hinweis</h3>
-            <p>Demo- und Präsentations-Website erstellt von <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">NASer Solutions</a>. Vor finalem Livegang sind die vollständigen Register-, Inhaber- und USt-IdNr.-Angaben des Betreibers zu ergänzen.</p>
+            <p>Demo- und Präsentations-Website erstellt von <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">Naser Solutions</a>. Vor finalem Livegang sind die vollständigen Register-, Inhaber- und USt-IdNr.-Angaben des Betreibers zu ergänzen.</p>
           `
         },
         en: {
@@ -654,7 +654,7 @@
             <h3>Contact &amp; Social</h3>
             <p>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a><br>Location: <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer">Google Maps Listing</a></p>
             <h3>Notice</h3>
-            <p>Website crafted by <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">NASer Solutions</a>. Full operator legal &amp; tax details should be finalized prior to production domain launch.</p>
+            <p>Website crafted by <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">Naser Solutions</a>. Full operator legal &amp; tax details should be finalized prior to production domain launch.</p>
           `
         }
       },
