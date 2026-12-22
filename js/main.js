@@ -1,10 +1,9 @@
 /* ==========================================================================
-   Moonrock's Hanau — Clean Interactive Engine
-   - Auto-Hiding Header + Scroll Progress Hairline
-   - Radial View-Transition Theme Toggle (Dark / Light)
-   - Bilingual DE / EN Switcher
-   - VIP & Gallery Lightbox (Prev / Next / Escape)
-   - Interruptible FAQ Accordion + Address Copy Toast + Legal Modals
+   Moonrock's Hanau — Ultraviolet Neon-Glass Interactive Engine
+   - GPU Scroll Parallax for UV Chandelier Prism & Crystal Lattice Backdrop
+   - Scroll-Activated Neon Ambiance Headings (.neon-heading.is-lit)
+   - Live 7-Category / 89-Item QR-Aligned Speisekarte Board + Filter Pills
+   - Auto-Highlighted Opening Hours, Radial Dark/Light Toggle, DE/EN, Lightbox
    Crafted by Naser Solutions
    ========================================================================== */
 
@@ -14,54 +13,35 @@
   const I18N = {
     de: {
       'nav.lounge': 'Lounge',
-      'nav.menu': 'Speisekarte',
+      'nav.orderMenu': 'Speisekarte',
       'nav.gallery': 'Einblicke',
       'nav.reviews': 'Bewertungen',
       'nav.location': 'Standort',
       'hero.reviewsPill': '(25) · Lamboystraße 18',
       'hero.titleSub': 'Smoke ’n Chill Lounge · Café · Gaming',
-      'hero.lead': '420-freundliche Lounge und Café-Bar in Hanau-Lamboy. Frische Mini-Pancakes, Siebträger-Kaffee, Chocomel und Popcorn — dazu PlayStation 5, FUN4FOUR, Darts, Boxautomat und Live-Fußball.',
-      'hero.menuCta': 'Zur Speisekarte',
+      'hero.lead': '420-freundliche Lounge und Café-Bar in Hanau-Lamboy. Mini-Pancakes, Kaffee, Chocomel, Smoothies und Fingerfood — dazu PS5, FUN4FOUR, Darts, Boxer-Automat und Live-Fußball.',
+      'hero.orderCta': 'Speisekarte & Bestellen',
+      'hero.menuPreview': 'Alle Preise',
+      'hero.trustLine': 'So–Do 15:00–02:00 · Fr & Sa 15:00–04:00 · WhatsApp +49 1521 2648876',
       'lounge.title': 'Die Lounge',
-      'lounge.desc': 'Lounge, Bar und Gaming unter einem Dach in der Lamboystraße 18 — ruhig, gepflegt und ohne Hektik.',
+      'lounge.desc': 'UV-Kronleuchter, Samt-Booths, Bar und Gaming unter einem Dach in der Lamboystraße 18.',
       'lounge.c1Title': 'Smoke ’n Chill',
-      'lounge.c1Text': 'Entspannte 420-freundliche Atmosphäre mit schwarzen Samt-Booths, Marmortischen, Kronleuchter und individueller Street-Art an den Wänden.',
+      'lounge.c1Text': 'Entspannte 420-freundliche Atmosphäre mit schwarzen Samt-Booths, Marmortischen, Kristall-Kronleuchter im UV-Licht und individueller Street-Art.',
       'lounge.c2Title': 'PlayStation 5 & FUN4FOUR',
       'lounge.c2Text': 'EA FC (FIFA) und UFC 5 auf PS5, interaktiver FUN4FOUR-Multiplayer-Touchtisch sowie Live-Fußball und WM-Spiele auf großen Screens.',
       'lounge.c3Title': 'Mini-Pancakes, Kaffee & Bar',
-      'lounge.c3Text': 'Frisch gebackene Mini-Pancakes mit Nutella und Früchten, warmes Popcorn, Siebträger-Kaffee, türkischer Çay und eiskaltes Chocomel.',
-      'lounge.c4Title': 'Darts, Boxer & Automaten',
-      'lounge.c4Text': 'Elektronischer Dartautomat, Boxer-Automat, Spielautomaten sowie eigene Snack-Automaten mit Import-Sweets, Yogurette, Milka und RAW-Zubehör.',
+      'lounge.c3Text': 'Frische Mini-Pancakes ab 4,00 €, zehn Toppings, Smoothies, Siebträger-Kaffee, türkischer Çay, eiskaltes Chocomel und Fingerfood.',
+      'lounge.c4Title': 'Darts, Boxer & Kiosk',
+      'lounge.c4Text': 'Elektronischer Dartautomat, Boxer-Automat, Spielautomaten sowie Kiosk-Auswahl mit Snacks, RAW/OCB/Elements-Papers, Cones und PURIZE-Filtern.',
       'menu.title': 'Speisekarte',
-      'menu.desc': 'Alles auf einen Blick — frisch an der Bar zubereitet und eiskalt serviert.',
-      'menu.tabSweets': 'Sweets & Food',
-      'menu.tabHot': 'Kaffee & Tee',
-      'menu.tabCold': 'Cold Drinks',
-      'menu.honestNote': 'Faire Preise direkt an der Bar · Tagesaktuelle Specials auf @moonrockshanau',
-      'menu.s1Name': 'Mini-Pancakes (Poffertjes)',
-      'menu.s1Desc': 'Warm mit Nutella, frischen Erdbeeren, Banane & Puderzucker',
-      'menu.s2Name': 'Frisches Popcorn',
-      'menu.s2Desc': 'Direkt aus der Popcorn-Maschine an der Bar',
-      'menu.s3Name': 'Food & Fingerfood',
-      'menu.s3Desc': 'Pizza, Burger, knusprige Pommes & Snacks',
-      'menu.s4Name': 'Import-Sweets & Automaten',
-      'menu.s4Desc': 'Yogurette, Milka, Kinder Bueno, M&M\'s & Import-Auswahl',
-      'menu.h1Name': 'Espresso & Doppio',
-      'menu.h1Desc': 'Frisch gemahlen aus der Siebträgermaschine',
-      'menu.h2Name': 'Cappuccino & Latte Macchiato',
-      'menu.h2Desc': 'Kräftiger Espresso mit feinem Milchschaum',
-      'menu.h3Name': 'Türkischer Çay',
-      'menu.h3Desc': 'Heiß im Tulpenglas mit Würfelzucker serviert',
-      'menu.h4Name': 'Heiße Schokolade & Specials',
-      'menu.h4Desc': 'Cremige Schokolade und wechselnde Bar-Empfehlungen',
-      'menu.c1Name': 'Chocomel',
-      'menu.c1Desc': 'Eiskalt direkt aus dem Kühlschrank',
-      'menu.c2Name': 'Red Bull & Energy Drinks',
-      'menu.c2Desc': 'Verschiedene Sorten eisgekühlt serviert',
-      'menu.c3Name': 'Coca-Cola, Fanta, Sprite & Eistee',
-      'menu.c3Desc': 'Klassische Softdrinks aus dem Getränkekühlschrank',
-      'menu.c4Name': 'Alkoholfreie Lounge-Drinks',
-      'menu.c4Desc': 'Erfrischende Säfte und Mix-Getränke',
+      'menu.desc': 'Alle 7 Kategorien und 89 Originalpreise auf einen Blick — oder direkt am Tisch über unsere digitale QR-Speisekarte bestellen.',
+      'menu.openSubpage': 'Zur Tischbestellung & Musikwunsch →',
+      'menu.allLabel': 'Alle',
+      'menu.itemsUnit': 'Artikel',
+      'menu.qrTitle': 'Vor Ort an Tisch 1–15? Direkt per QR-Speisekarte bestellen',
+      'menu.qrDesc': 'Wähle deine Drinks, Pancakes oder Snacks, hänge optional direkt deinen Musikwunsch für die Lounge an und schicke alles per WhatsApp an unser Team.',
+      'menu.qrBtn': 'Digitale Speisekarte öffnen',
+      'menu.musicBtn': '🎵 Musikvorschlag',
       'gallery.title': 'Einblicke',
       'gallery.desc': 'Originalaufnahmen direkt aus der Lamboystraße 18.',
       'gallery.vipTitle': 'Zu Besuch: Azzi Memo & Schjar',
@@ -71,21 +51,23 @@
       'reviews.mapsCta': 'Auf Google Maps ansehen',
       'reviews.verified': 'Verifizierte Rezension',
       'location.title': 'Standort & Kontakt',
-      'location.desc': 'Lamboystraße 18 in Hanau-Lamboy — komm einfach vorbei oder schreib uns direkt auf Instagram.',
+      'location.desc': 'Lamboystraße 18 in Hanau-Lamboy — komm einfach vorbei, bestell direkt am Tisch oder schreib uns per WhatsApp & Instagram.',
       'location.copy': 'Kopieren',
-      'location.hoursTitle': 'Öffnungszeiten & Live-Updates',
-      'location.hoursDesc': 'Aktuelle Öffnungszeiten, Live-Fußball-Termine und Specials teilen wir täglich in unseren Stories auf @moonrockshanau.',
+      'location.hoursTitle': 'Öffnungszeiten',
+      'location.hoursSunThu': 'Sonntag – Donnerstag',
+      'location.hoursFriSat': 'Freitag & Samstag',
+      'location.whatsappLabel': 'Telefon & WhatsApp-Tischbestellung',
       'location.mapsBtn': 'Route in Google Maps',
       'faq.title': 'Häufige Fragen',
       'faq.q1': 'Was erwartet mich im Moonrock\'s Hanau?',
-      'faq.a1': 'Eine 420-freundliche Smoke ’n Chill Lounge mit Café-Bar in der Lamboystraße 18. Vor Ort gibt es frische Mini-Pancakes, Popcorn, Fingerfood, Siebträger-Kaffee, türkischen Çay, Chocomel sowie PS5, FUN4FOUR, Darts, Boxer-Automat und Live-Fußball.',
-      'faq.q2': 'Muss ich vorher reservieren?',
-      'faq.a2': 'Nein, du kannst jederzeit spontan vorbeikommen. Bei größeren Gruppen oder Top-Spielen schreib uns einfach kurz über @moonrockshanau auf Instagram.',
-      'faq.q3': 'Wo sehe ich aktuelle Öffnungszeiten & Specials?',
-      'faq.a3': 'Tagesaktuelle Öffnungszeiten, „Wir haben geöffnet“-Updates und Live-Fußball-Termine findest du in unseren Stories auf @moonrockshanau.',
+      'faq.a1': 'Eine 420-freundliche Smoke ’n Chill Lounge mit Café-Bar in der Lamboystraße 18. Vor Ort gibt es frische Mini-Pancakes, Fingerfood, Siebträger-Kaffee, Çay, Chocomel, Smoothies sowie PS5, FUN4FOUR, Darts, Boxer-Automat und Live-Fußball.',
+      'faq.q2': 'Wie funktioniert die digitale Speisekarte & Musikwunsch?',
+      'faq.a2': 'Über unsere Speisekarten-Unterseite wählst du direkt an Tisch 1–15 deine Drinks, Pancakes oder Snacks aus, fügst auf Wunsch direkt einen Song für die Lounge hinzu und sendest die fertige Bestellung per WhatsApp an die Bar.',
+      'faq.q3': 'Wann hat Moonrock\'s Hanau geöffnet?',
+      'faq.a3': 'Sonntag bis Donnerstag von 15:00 bis 02:00 Uhr sowie Freitag und Samstag von 15:00 bis 04:00 Uhr. Tagesaktuelle Specials und Fußball-Termine posten wir zusätzlich auf @moonrockshanau.',
       'faq.q4': 'Wie erreiche ich Moonrock\'s Hanau?',
       'faq.a4': 'Direkt in Hanau-Lamboy in der Lamboystraße 18, 63452 Hanau (Plus Code 4WRJ+J3 Hanau) — schnell erreichbar aus der Innenstadt und dem gesamten Main-Kinzig-Kreis.',
-      'footer.tagline': 'Lamboystraße 18, 63452 Hanau',
+      'footer.tagline': 'Lamboystraße 18, 63452 Hanau · +49 1521 2648876',
       'footer.imprint': 'Impressum',
       'footer.privacy': 'Datenschutz',
       'footer.credit': 'Website by',
@@ -93,54 +75,35 @@
     },
     en: {
       'nav.lounge': 'Lounge',
-      'nav.menu': 'Menu',
+      'nav.orderMenu': 'Menu',
       'nav.gallery': 'Gallery',
       'nav.reviews': 'Reviews',
       'nav.location': 'Location',
       'hero.reviewsPill': '(25) · Lamboystraße 18',
       'hero.titleSub': 'Smoke ’n Chill Lounge · Café · Gaming',
-      'hero.lead': '420-friendly lounge and café bar in Hanau-Lamboy. Fresh mini pancakes, portafilter coffee, chilled Chocomel and popcorn — plus PlayStation 5, FUN4FOUR, darts, punching machine and live football.',
-      'hero.menuCta': 'View Menu',
+      'hero.lead': '420-friendly lounge and café bar in Hanau-Lamboy. Fresh mini pancakes, coffee, chilled Chocomel, smoothies and finger food — plus PS5, FUN4FOUR, darts, punching machine and live football.',
+      'hero.orderCta': 'Menu & Table Order',
+      'hero.menuPreview': 'All Prices',
+      'hero.trustLine': 'Sun–Thu 15:00–02:00 · Fri & Sat 15:00–04:00 · WhatsApp +49 1521 2648876',
       'lounge.title': 'The Lounge',
-      'lounge.desc': 'Lounge, bar and gaming under one roof at Lamboystraße 18 — calm, clean and welcoming.',
+      'lounge.desc': 'UV crystal chandelier, velvet booths, bar and gaming under one roof at Lamboystraße 18.',
       'lounge.c1Title': 'Smoke ’n Chill',
-      'lounge.c1Text': 'Laid-back 420-friendly atmosphere with black velvet booths, marble tables, chandelier and custom street art murals.',
+      'lounge.c1Text': 'Laid-back 420-friendly atmosphere with black velvet booths, marble tables, UV crystal chandelier lighting and custom street art murals.',
       'lounge.c2Title': 'PlayStation 5 & FUN4FOUR',
       'lounge.c2Text': 'EA FC (FIFA) and UFC 5 on PS5, interactive FUN4FOUR multiplayer touch table plus live football and tournament screenings.',
       'lounge.c3Title': 'Mini Pancakes, Coffee & Bar',
-      'lounge.c3Text': 'Freshly made mini pancakes with Nutella and fresh fruit, warm popcorn, portafilter espresso, Turkish çay and ice-cold Chocomel.',
-      'lounge.c4Title': 'Darts, Boxer & Vending',
-      'lounge.c4Text': 'Electronic dartboard, Boxer punching machine, gaming cabinets plus on-site snack vending with import sweets, Yogurette, Milka and RAW papers.',
+      'lounge.c3Text': 'Fresh mini pancakes from €4.00, ten toppings, fruit smoothies, portafilter coffee, Turkish çay, ice-cold Chocomel and finger food.',
+      'lounge.c4Title': 'Darts, Boxer & Kiosk',
+      'lounge.c4Text': 'Electronic dartboard, Boxer punching machine, gaming cabinets plus kiosk snacks, RAW/OCB/Elements papers, cones and PURIZE filters.',
       'menu.title': 'Menu',
-      'menu.desc': 'Everything at a glance — freshly prepared at the bar and served ice-cold.',
-      'menu.tabSweets': 'Sweets & Food',
-      'menu.tabHot': 'Coffee & Tea',
-      'menu.tabCold': 'Cold Drinks',
-      'menu.honestNote': 'Fair prices directly at the bar · Daily specials on @moonrockshanau',
-      'menu.s1Name': 'Mini Pancakes (Poffertjes)',
-      'menu.s1Desc': 'Served warm with Nutella, fresh strawberries, banana & powdered sugar',
-      'menu.s2Name': 'Fresh Popcorn',
-      'menu.s2Desc': 'Straight from our bar popcorn machine',
-      'menu.s3Name': 'Food & Finger Food',
-      'menu.s3Desc': 'Pizza, burgers, crispy fries & bar snacks',
-      'menu.s4Name': 'Import Sweets & Vending',
-      'menu.s4Desc': 'Yogurette, Milka, Kinder Bueno, M&M\'s & import selection',
-      'menu.h1Name': 'Espresso & Doppio',
-      'menu.h1Desc': 'Freshly ground on our portafilter machine',
-      'menu.h2Name': 'Cappuccino & Latte Macchiato',
-      'menu.h2Desc': 'Rich espresso with velvety microfoam',
-      'menu.h3Name': 'Turkish Çay',
-      'menu.h3Desc': 'Served hot in a tulip glass with sugar cubes',
-      'menu.h4Name': 'Hot Chocolate & Specials',
-      'menu.h4Desc': 'Rich hot chocolate and rotating bar favorites',
-      'menu.c1Name': 'Chocomel',
-      'menu.c1Desc': 'Ice-cold straight from the fridge',
-      'menu.c2Name': 'Red Bull & Energy Drinks',
-      'menu.c2Desc': 'Multiple flavors served ice-cold',
-      'menu.c3Name': 'Coca-Cola, Fanta, Sprite & Iced Tea',
-      'menu.c3Desc': 'Chilled soft drinks straight from the cooler',
-      'menu.c4Name': 'Non-Alcoholic Lounge Drinks',
-      'menu.c4Desc': 'Refreshing juices and soft mixes',
+      'menu.desc': 'All 7 categories and 89 verified prices at a glance — or order straight from your table via our digital QR menu.',
+      'menu.openSubpage': 'Open Table Order & Song Request →',
+      'menu.allLabel': 'All',
+      'menu.itemsUnit': 'items',
+      'menu.qrTitle': 'Sitting at Table 1–15? Order directly via our digital QR menu',
+      'menu.qrDesc': 'Pick your drinks, pancakes or snacks, optionally attach your song request for the lounge, and send everything straight to our team on WhatsApp.',
+      'menu.qrBtn': 'Open Digital Menu',
+      'menu.musicBtn': '🎵 Song Request',
       'gallery.title': 'Gallery',
       'gallery.desc': 'Original photos straight from Lamboystraße 18.',
       'gallery.vipTitle': 'Visiting: Azzi Memo & Schjar',
@@ -150,21 +113,23 @@
       'reviews.mapsCta': 'View on Google Maps',
       'reviews.verified': 'Verified Review',
       'location.title': 'Location & Contact',
-      'location.desc': 'Lamboystraße 18 in Hanau-Lamboy — drop by anytime or reach us directly on Instagram.',
+      'location.desc': 'Lamboystraße 18 in Hanau-Lamboy — drop by anytime, order right from your table, or reach us on WhatsApp & Instagram.',
       'location.copy': 'Copy',
-      'location.hoursTitle': 'Opening Hours & Live Updates',
-      'location.hoursDesc': 'Daily opening hours, live football fixtures and specials are shared every day in our Stories at @moonrockshanau.',
+      'location.hoursTitle': 'Opening Hours',
+      'location.hoursSunThu': 'Sunday – Thursday',
+      'location.hoursFriSat': 'Friday & Saturday',
+      'location.whatsappLabel': 'Phone & WhatsApp Table Orders',
       'location.mapsBtn': 'Directions on Google Maps',
       'faq.title': 'Frequently Asked Questions',
       'faq.q1': 'What can I expect at Moonrock\'s Hanau?',
-      'faq.a1': 'A 420-friendly Smoke ’n Chill lounge and café bar at Lamboystraße 18 with fresh mini pancakes, popcorn, finger food, portafilter coffee, Turkish tea, Chocomel, plus PS5, FUN4FOUR, darts, a Boxer punching machine and live football.',
-      'faq.q2': 'Do I need a reservation?',
-      'faq.a2': 'No, walk-ins are welcome anytime. For bigger groups or major match nights, just send a quick message to @moonrockshanau on Instagram.',
-      'faq.q3': 'Where can I check current opening hours & specials?',
-      'faq.a3': 'Daily opening hours, live status updates and football screenings are posted in our Stories on @moonrockshanau.',
+      'faq.a1': 'A 420-friendly Smoke ’n Chill lounge and café bar at Lamboystraße 18 with fresh mini pancakes, finger food, portafilter coffee, Turkish tea, Chocomel, smoothies, plus PS5, FUN4FOUR, darts, a Boxer punching machine and live football.',
+      'faq.q2': 'How do the digital menu & song requests work?',
+      'faq.a2': 'On our digital menu page you pick your drinks, pancakes or snacks for Tables 1–15, optionally attach a song request for the lounge speakers, and send the prepared order straight to our bar via WhatsApp.',
+      'faq.q3': 'When is Moonrock\'s Hanau open?',
+      'faq.a3': 'Sunday through Thursday from 15:00 to 02:00 and Friday & Saturday from 15:00 to 04:00. Daily specials and football fixtures are also posted on @moonrockshanau.',
       'faq.q4': 'How do I get to Moonrock\'s Hanau?',
       'faq.a4': 'Right in Hanau-Lamboy at Lamboystraße 18, 63452 Hanau (Plus Code 4WRJ+J3 Hanau) — easy to reach from central Hanau and across the Main-Kinzig region.',
-      'footer.tagline': 'Lamboystraße 18, 63452 Hanau',
+      'footer.tagline': 'Lamboystraße 18, 63452 Hanau · +49 1521 2648876',
       'footer.imprint': 'Imprint',
       'footer.privacy': 'Privacy',
       'footer.credit': 'Website by',
@@ -173,6 +138,7 @@
   };
 
   let currentLang = 'de';
+  let activeMenuCat = 'all';
   let toastTimer = null;
 
   const toastEl = document.getElementById('toast');
@@ -184,21 +150,148 @@
     toastTimer = setTimeout(() => toastEl.classList.remove('is-visible'), 2600);
   }
 
-  /* Auto-Hiding Header & Scroll Progress */
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  /* Render QR-Aligned Speisekarte Board (7 Categories, 89 Real Items) */
+  function renderMenuSection() {
+    const data = window.MOONROCKS_MENU;
+    const filterBar = document.getElementById('menuFilterBar');
+    const grid = document.getElementById('menuGrid');
+    if (!data || !filterBar || !grid) return;
+
+    const totalItems = data.categories.reduce((acc, c) => acc + c.items.length, 0);
+    const allLabel = I18N[currentLang]['menu.allLabel'] || 'Alle';
+    const itemsUnit = I18N[currentLang]['menu.itemsUnit'] || 'Artikel';
+
+    // Category filter pills
+    const pillsHtml = [
+      `<button type="button" class="menu-pill${activeMenuCat === 'all' ? ' is-active' : ''}" data-cat="all" role="tab" aria-selected="${activeMenuCat === 'all'}">${escapeHtml(allLabel)} <span class="menu-pill-count tabular-num">(${totalItems})</span></button>`
+    ];
+
+    data.categories.forEach((cat) => {
+      const label = cat.title[currentLang] || cat.title.de;
+      const isActive = activeMenuCat === cat.id;
+      pillsHtml.push(
+        `<button type="button" class="menu-pill${isActive ? ' is-active' : ''}" data-cat="${cat.id}" role="tab" aria-selected="${isActive}">${escapeHtml(label)} <span class="menu-pill-count tabular-num">${cat.items.length}</span></button>`
+      );
+    });
+    filterBar.innerHTML = pillsHtml.join('');
+
+    // Reorder for visual balance on desktop when "all" is selected:
+    // Row 1: Pancakes (11) | Heiße Getränke (8)
+    // Row 2: Protein & Smoothies (9) | Speisen & Fingerfood (9)
+    // Row 3: Softdrinks & Säfte (19, wide 2-col)
+    // Row 4: Snacks & Kiosk (24, wide 2-col)
+    // Row 5: Alkoholische Getränke (9, wide 2-col so ZERO half-empty bottom row!)
+    const orderedIds = ['cat1', 'cat3', 'cat4', 'cat6', 'cat5', 'cat2', 'cat7'];
+    const orderedCats = orderedIds
+      .map((id) => data.categories.find((c) => c.id === id))
+      .filter(Boolean);
+
+    grid.classList.toggle('is-filtered', activeMenuCat !== 'all');
+    grid.innerHTML = orderedCats
+      .map((cat) => {
+        const heading = cat.heading[currentLang] || cat.heading.de;
+        const isWide = cat.wide || cat.id === 'cat7';
+        const hidden = activeMenuCat !== 'all' && activeMenuCat !== cat.id;
+        const rowsHtml = cat.items
+          .map((item) => {
+            const badges = [];
+            if (item.bestseller) badges.push('<span class="badge-best">Bestseller</span>');
+            if (item.isNew) badges.push('<span class="badge-new">NEU</span>');
+            const noteHtml = item.desc
+              ? `<span class="menu-item-note">${escapeHtml(item.desc)}</span>`
+              : '';
+            return `
+              <li class="menu-item">
+                <div class="menu-item-top">
+                  <span class="menu-item-name">${escapeHtml(item.name)}${badges.join('')}</span>
+                  <span class="menu-leader" aria-hidden="true"></span>
+                  <span class="menu-price tabular-num">${escapeHtml(data.formatEuro(item.price, item.pricePrefix))}</span>
+                </div>
+                ${noteHtml}
+              </li>`;
+          })
+          .join('');
+
+        return `
+          <article class="menu-cat-card glass-surface${isWide ? ' is-wide' : ''}${hidden ? ' is-hidden' : ''}" data-cat-card="${cat.id}">
+            <div class="menu-cat-head">
+              <h3 class="menu-cat-title">${escapeHtml(heading)}</h3>
+              <span class="menu-cat-meta tabular-num">${cat.items.length} ${escapeHtml(itemsUnit)}</span>
+            </div>
+            <ul class="menu-items" role="list">${rowsHtml}</ul>
+          </article>`;
+      })
+      .join('');
+
+    filterBar.querySelectorAll('.menu-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeMenuCat = btn.getAttribute('data-cat') || 'all';
+        renderMenuSection();
+      });
+    });
+  }
+
+  /* Highlight Today's Opening Hours Row */
+  function initOpeningHours() {
+    const today = String(new Date().getDay());
+    document.querySelectorAll('.hours-row[data-days]').forEach((row) => {
+      const days = (row.getAttribute('data-days') || '').split(',');
+      row.classList.toggle('is-today', days.includes(today));
+    });
+  }
+
+  /* Auto-Hiding Header, Scroll Progress Beam & GPU Chandelier Parallax */
   function initScrollChrome() {
     const header = document.getElementById('siteHeader');
     const bar = document.getElementById('scrollProgress');
+    const lattice = document.getElementById('uvCrystalLattice');
+    const travelGlow = document.getElementById('uvTravelGlow');
+    const prismRays = document.getElementById('uvPrismRays');
+    const heroVisual = document.getElementById('heroVisual');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     let lastY = window.scrollY;
     let ticking = false;
 
     function update() {
       const y = window.scrollY;
       const docH = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      if (bar) bar.style.transform = `scaleX(${Math.min(1, Math.max(0, y / docH))})`;
+      const progress = Math.min(1, Math.max(0, y / docH));
+
+      if (bar) bar.style.transform = `scaleX(${progress})`;
       if (header) {
         if (y > 140 && y > lastY + 8) header.classList.add('is-hidden');
         else if (y < lastY - 6 || y < 90) header.classList.remove('is-hidden');
       }
+
+      if (!reducedMotion) {
+        if (lattice) {
+          lattice.style.transform = `translate3d(0, ${(-progress * 135).toFixed(1)}px, 0)`;
+        }
+        if (travelGlow) {
+          const glowY = -10 + progress * 68;
+          const glowX = Math.sin(progress * Math.PI) * 8;
+          travelGlow.style.transform = `translate3d(${glowX.toFixed(1)}%, ${glowY.toFixed(1)}vh, 0)`;
+        }
+        if (prismRays) {
+          prismRays.style.transform = `translate3d(${(-progress * 18).toFixed(1)}px, ${(-progress * 44).toFixed(1)}px, 0)`;
+        }
+        if (heroVisual && window.innerWidth >= 1024) {
+          const heroP = Math.min(1, y / Math.max(1, window.innerHeight));
+          heroVisual.style.transform = `translate3d(0, ${(-heroP * 26).toFixed(1)}px, 0)`;
+        } else if (heroVisual) {
+          heroVisual.style.transform = '';
+        }
+      }
+
       lastY = y;
       ticking = false;
     }
@@ -212,6 +305,28 @@
     update();
   }
 
+  /* Scroll-Activated Neon Ambiance Headings */
+  function initNeonHeadings() {
+    const headings = Array.from(document.querySelectorAll('.neon-heading'));
+    if (!headings.length) return;
+    if (!('IntersectionObserver' in window)) {
+      headings.forEach((h) => h.classList.add('is-lit'));
+      return;
+    }
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-lit');
+          }
+        });
+      },
+      { threshold: 0.25, rootMargin: '0px 0px -10% 0px' }
+    );
+    headings.forEach((h) => io.observe(h));
+  }
+
   /* Radial View-Transition Theme Toggle */
   function initThemeToggle() {
     const btn = document.getElementById('themeToggle');
@@ -220,15 +335,16 @@
     function applyTheme(next) {
       document.documentElement.setAttribute('data-theme', next);
       const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', next === 'dark' ? '#09090B' : '#F7F7F8');
+      if (meta) meta.setAttribute('content', next === 'dark' ? '#07050C' : '#F9F7FC');
       try { localStorage.setItem('moonrocks_theme', next); } catch (e) {}
     }
 
+    let transitioning = false;
     btn.addEventListener('click', (e) => {
       const current = document.documentElement.getAttribute('data-theme') || 'dark';
       const next = current === 'dark' ? 'light' : 'dark';
 
-      if (typeof document.startViewTransition !== 'function') {
+      if (transitioning || typeof document.startViewTransition !== 'function') {
         applyTheme(next);
         return;
       }
@@ -241,6 +357,7 @@
         Math.max(y, window.innerHeight - y)
       );
 
+      transitioning = true;
       const transition = document.startViewTransition(() => applyTheme(next));
       transition.ready.then(() => {
         document.documentElement.animate(
@@ -251,12 +368,13 @@
             ]
           },
           {
-            duration: 460,
+            duration: 420,
             easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
             pseudoElement: '::view-transition-new(root)'
           }
         );
       }).catch(() => {});
+      transition.finished.finally(() => { transitioning = false; });
     });
   }
 
@@ -281,6 +399,7 @@
         b.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
     }
+    renderMenuSection();
     try { localStorage.setItem('moonrocks_lang', lang); } catch (e) {}
   }
 
@@ -290,8 +409,12 @@
     });
     try {
       const saved = localStorage.getItem('moonrocks_lang');
-      if (saved === 'en' || saved === 'de') applyLanguage(saved);
+      if (saved === 'en' || saved === 'de') {
+        applyLanguage(saved);
+        return;
+      }
     } catch (e) {}
+    renderMenuSection();
   }
 
   /* Mobile Drawer */
@@ -420,9 +543,9 @@
             <h3>Angaben gemäß § 5 DDG</h3>
             <p><strong>Moonrock's Hanau</strong><br>Lamboystraße 18<br>63452 Hanau, Deutschland</p>
             <h3>Kontakt &amp; Social Media</h3>
-            <p>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a><br>Standort: <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer">Google Maps Eintrag</a></p>
+            <p>Telefon / WhatsApp: <a href="tel:+4915212648876">+49 1521 2648876</a><br>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a><br>Standort: <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer">Google Maps Eintrag</a></p>
             <h3>Hinweis</h3>
-            <p>Website erstellt von <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">Naser Solutions</a>. Vor finalem Livegang sind die vollständigen Inhaber- und Registerangaben des Betreibers zu ergänzen.</p>
+            <p>Website erstellt von <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">Naser Solutions</a>. Vor finalem Livegang sind Betreibername/Firma, Rechtsform, E-Mail-Adresse und ggf. Umsatzsteuer-ID zu ergänzen.</p>
           `
         },
         en: {
@@ -431,7 +554,7 @@
             <h3>Information pursuant to § 5 DDG</h3>
             <p><strong>Moonrock's Hanau</strong><br>Lamboystraße 18<br>63452 Hanau, Germany</p>
             <h3>Contact &amp; Social</h3>
-            <p>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a><br>Location: <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer">Google Maps Listing</a></p>
+            <p>Phone / WhatsApp: <a href="tel:+4915212648876">+49 1521 2648876</a><br>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a><br>Location: <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer">Google Maps Listing</a></p>
             <h3>Notice</h3>
             <p>Website crafted by <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer">Naser Solutions</a>. Full operator legal details should be finalized prior to production domain launch.</p>
           `
@@ -443,10 +566,10 @@
           html: `
             <h3>1. Allgemeine Hinweise</h3>
             <p>Diese Website speichert keinerlei personenbezogene Daten in eigenen Datenbanken und nutzt keine Werbe-Tracker.</p>
-            <h3>2. Lokale Einstellungen</h3>
-            <p>Ausschließlich Sprache (DE/EN) und Farbmodus (Dark/Light) werden lokal im Browser (localStorage) gespeichert.</p>
-            <h3>3. Externe Dienste</h3>
-            <p>Beim Laden der eingebetteten Google-Maps-Karte sowie beim Öffnen externer Links (Instagram, Google Maps) gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
+            <h3>2. Tischbestellung über WhatsApp</h3>
+            <p>Auf der Speisekarten-Unterseite werden Bestellungen ausschließlich lokal im Browser zusammengestellt und erst nach aktivem Klick über WhatsApp an die offizielle Moonrock’s-Nummer übermittelt.</p>
+            <h3>3. Lokale Einstellungen &amp; Externe Dienste</h3>
+            <p>Nur Sprache (DE/EN) und Farbmodus (Dark/Light) werden lokal im Browser gespeichert. Beim Laden von Google Maps oder Öffnen von Instagram/WhatsApp gelten die Datenschutzrichtlinien der jeweiligen Anbieter.</p>
           `
         },
         en: {
@@ -454,10 +577,10 @@
           html: `
             <h3>1. General Notice</h3>
             <p>This website does not store personal user data in backend databases and uses no advertising trackers.</p>
-            <h3>2. Local Preferences</h3>
-            <p>Only browser localStorage is used to remember your language (DE/EN) and color theme (Dark/Light).</p>
-            <h3>3. External Links &amp; Map Embed</h3>
-            <p>Loading the embedded Google Map or opening external links (Instagram, Google Maps) is subject to the respective provider's privacy policy.</p>
+            <h3>2. WhatsApp Table Orders</h3>
+            <p>On the digital menu page, orders are composed locally in your browser and transmitted via WhatsApp only when you actively send them.</p>
+            <h3>3. Local Preferences &amp; External Services</h3>
+            <p>Only language (DE/EN) and color theme (Dark/Light) are saved in browser localStorage. External links and Google Maps are governed by their providers' privacy policies.</p>
           `
         }
       }
@@ -488,11 +611,28 @@
     });
   }
 
-  /* GPU Scroll Reveal */
+  /* GPU Scroll Reveal (Guaranteed Visibility on Scroll & Anchor Jumps) */
   function initReveals() {
     const els = Array.from(document.querySelectorAll('.reveal'));
+    const headings = Array.from(document.querySelectorAll('.neon-heading'));
+
+    function sweep() {
+      const cutoff = window.innerHeight * 1.08;
+      els.forEach((el) => {
+        if (!el.classList.contains('is-in') && el.getBoundingClientRect().top < cutoff) {
+          el.classList.add('is-in');
+        }
+      });
+      headings.forEach((h) => {
+        if (!h.classList.contains('is-lit') && h.getBoundingClientRect().top < cutoff) {
+          h.classList.add('is-lit');
+        }
+      });
+    }
+
     if (!('IntersectionObserver' in window)) {
       els.forEach((el) => el.classList.add('is-in'));
+      headings.forEach((h) => h.classList.add('is-lit'));
       return;
     }
 
@@ -505,22 +645,21 @@
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+      { threshold: 0.02, rootMargin: '0px 0px 40px 0px' }
     );
     els.forEach((el) => io.observe(el));
 
-    setTimeout(() => {
-      els.forEach((el) => {
-        const r = el.getBoundingClientRect();
-        if (r.top < window.innerHeight * 1.15) el.classList.add('is-in');
-      });
-    }, 300);
+    window.addEventListener('scroll', sweep, { passive: true });
+    sweep();
+    setTimeout(sweep, 260);
   }
 
   const yearEl = document.getElementById('yearNow');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  initOpeningHours();
   initScrollChrome();
+  initNeonHeadings();
   initThemeToggle();
   initLangSwitch();
   initMobileDrawer();

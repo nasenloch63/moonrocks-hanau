@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Digitale Speisekarte &amp; Tischbestellung — Moonrock's Hanau</title>
+  <meta name="description" content="Digitale QR-Speisekarte von Moonrock's Hanau (Lamboystraße 18, 63452 Hanau): Alle 7 Kategorien und 89 Produkte — Mini-Pancakes, Snacks, Kaffee, Smoothies, Softdrinks, Fingerfood, Drinks, WhatsApp-Tischbestellung &amp; Musikvorschlag.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#07050C">
+  <link rel="canonical" href="https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Moonrock's Hanau">
+  <meta property="og:title" content="Digitale Speisekarte &amp; Tischbestellung — Moonrock's Hanau">
+  <meta property="og:description" content="Scannen · Auswählen · Genießen — Alle 89 Produkte, Tischbestellung für Tisch 1–15 per WhatsApp &amp; direkter Musikvorschlag für die Lounge.">
+  <meta property="og:url" content="https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/">
+  <meta property="og:image" content="https://moonrocks-hanau.185-117-3-118.sslip.io/assets/images/og-cover.jpg?v=20261222b">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../assets/icons/favicon.png?v=20261222b">
+  <link rel="apple-touch-icon" href="../assets/images/moonrocks-logo.png?v=20261222b">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Prevent Theme Flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('moonrocks_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../css/styles.css?v=20261222b">
+  <link rel="stylesheet" href="../css/menu-page.css?v=20261222b">
+</head>
+<body>
+  <!-- Site-Wide UV Chandelier Prism & Crystal Facet Backdrop (IMG_9122 Lighting DNA) -->
+  <div class="uv-backdrop" aria-hidden="true">
+    <div class="uv-prism-rays" id="uvPrismRays"></div>
+    <div class="uv-travel-glow" id="uvTravelGlow"></div>
+    <div class="uv-crystal-lattice" id="uvCrystalLattice">
+      <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <defs>
+          <g id="mr-crystal-prism">
+            <line x1="0" y1="-34" x2="0" y2="-22" stroke-width="0.9" opacity="0.65" />
+            <polygon points="0,-22 13,-4 0,24 -13,-4" />
+            <polyline points="-13,-4 0,2 13,-4" fill="none" stroke-width="0.75" opacity="0.7" />
+            <line x1="0" y1="-22" x2="0" y2="24" stroke-width="0.75" opacity="0.6" />
+          </g>
+          <pattern id="mr-crystal-desktop" width="136" height="148" patternUnits="userSpaceOnUse">
+            <g fill="var(--lattice-fill)" stroke="var(--lattice-stroke)" stroke-width="1" stroke-linejoin="round">
+              <use href="#mr-crystal-prism" transform="translate(34, 38)" />
+              <use href="#mr-crystal-prism" transform="translate(102, 38) scale(0.78)" />
+              <use href="#mr-crystal-prism" transform="translate(0, 112) scale(0.78)" />
+              <use href="#mr-crystal-prism" transform="translate(68, 112)" />
+              <use href="#mr-crystal-prism" transform="translate(136, 112) scale(0.78)" />
+            </g>
+          </pattern>
+          <pattern id="mr-crystal-mobile" width="136" height="148" patternUnits="userSpaceOnUse" patternTransform="scale(0.74)">
+            <g fill="var(--lattice-fill)" stroke="var(--lattice-stroke)" stroke-width="1.15" stroke-linejoin="round">
+              <use href="#mr-crystal-prism" transform="translate(34, 38)" />
+              <use href="#mr-crystal-prism" transform="translate(102, 38) scale(0.78)" />
+              <use href="#mr-crystal-prism" transform="translate(0, 112) scale(0.78)" />
+              <use href="#mr-crystal-prism" transform="translate(68, 112)" />
+              <use href="#mr-crystal-prism" transform="translate(136, 112) scale(0.78)" />
+            </g>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#mr-crystal-desktop)" class="uv-lattice-desktop" />
+        <rect width="100%" height="100%" fill="url(#mr-crystal-mobile)" class="uv-lattice-mobile" />
+      </svg>
+    </div>
+    <div class="uv-backdrop-veil"></div>
+  </div>
+
+  <!-- Scroll Progress Neon Beam -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Frosted Neon-Glass Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-pill" aria-label="Speisekarten-Navigation">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <a href="../" class="qr-nav-back" aria-label="Zurück zur Startseite">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+          <span>Startseite</span>
+        </a>
+        <a href="#top" class="brand-lockup" aria-label="Moonrock's Hanau Speisekarte">
+          <span class="brand-logo-wrap">
+            <img src="../assets/images/moonrocks-logo.webp?v=20261220d" alt="Moonrock's Hanau Logo" width="38" height="38" class="brand-logo-img">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Moonrock's</span>
+            <span class="brand-city">Speisekarte</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Quick Song Request Trigger -->
+        <button type="button" class="qr-music-nav-btn" id="headerMusicBtn" aria-label="Musikvorschlag öffnen">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+          <span>Musikvorschlag</span>
+        </button>
+
+        <!-- Radial Dark/Light Theme Toggle -->
+        <button type="button" class="icon-pill-btn theme-toggle" id="themeToggle" aria-label="Farbmodus wechseln" title="Dark / Light Mode">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO & STATS STRIP (1:1 Data Preserved, Award-Winning Neon-Glass Redesign) -->
+    <section class="qr-hero">
+      <div class="container">
+        <div class="qr-hero-card glass-surface">
+          <div class="qr-hero-top">
+            <div>
+              <div class="qr-hero-brand-row">
+                <div class="qr-hero-emblem">
+                  <img src="../assets/images/moonrocks-logo.webp?v=20261220d" alt="Moonrock's Hanau Emblem" width="64" height="64">
+                </div>
+                <div>
+                  <span class="qr-eyebrow">Digitale Speisekarte</span>
+                  <h1 class="qr-hero-title neon-heading is-lit">Moonrock's Hanau</h1>
+                </div>
+              </div>
+              <p class="qr-hero-sub">Scannen · Auswählen · Genießen</p>
+              <p class="qr-hero-lead">
+                Alle 7 Kategorien und 89 Produkte direkt am Tisch auswählen — inklusive direktem Musikvorschlag für unsere Lounge-Playlist.
+              </p>
+            </div>
+
+            <div class="qr-hero-actions">
+              <div class="qr-hero-cta-row">
+                <a href="https://wa.me/4915212648876" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                  Per WhatsApp bestellen
+                </a>
+                <button type="button" class="btn-glass btn-glass-neon" id="heroMusicBtn">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                  <span>Musikvorschlag</span>
+                </button>
+              </div>
+              <div class="qr-whatsapp-meta tabular-num">
+                <span>WhatsApp-Bestellung:</span>
+                <a href="tel:+4915212648876">+49 1521 2648876</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3-Card Neon-Glass Stats Strip -->
+          <div class="qr-stats-grid" aria-label="Moonrock's Kennzahlen">
+            <div class="qr-stat-card">
+              <span class="qr-stat-num tabular-num" data-counter="1500">1.500+</span>
+              <span class="qr-stat-label">Zufriedene Besucher</span>
+            </div>
+            <div class="qr-stat-card">
+              <span class="qr-stat-num tabular-num" data-counter="5000">5.000+</span>
+              <span class="qr-stat-label">Servierte Getränke</span>
+            </div>
+            <div class="qr-stat-card">
+              <span class="qr-stat-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.447a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.447a1 1 0 0 0-1.175 0l-3.368 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.286-3.957z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.447a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.447a1 1 0 0 0-1.175 0l-3.368 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.286-3.957z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.447a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.447a1 1 0 0 0-1.175 0l-3.368 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.286-3.957z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.447a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.447a1 1 0 0 0-1.175 0l-3.368 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.286-3.957z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 0 0 .95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.447a1 1 0 0 0-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.447a1 1 0 0 0-1.175 0l-3.368 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 0 0-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 0 0 .95-.69l1.286-3.957z"/></svg>
+              </span>
+              <span class="qr-stat-label">Coffee · Vibes · Lounge</span>
+            </div>
+          </div>
+
+          <p class="qr-stats-note">
+            Hinweis: Die Statistik ist eine Anzeige auf der Website. Es werden dafür keine Kundendaten und keine Besucherdaten gespeichert.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN 2-COLUMN WORKSPACE: STICKY RAIL + MENU (LEFT) | STICKY CART & 🎵 MUSIKVORSCHLAG STUDIO (RIGHT) -->
+    <section class="container qr-workspace" aria-label="Speisekarte und Warenkorb">
+      <div class="qr-left-col">
+        <!-- STICKY CATEGORY NAV RAIL + LIVE SEARCH (ZERO OVERLAP WITH CART) -->
+        <div class="qr-sticky-rail">
+          <div class="qr-rail-shell">
+            <nav class="qr-cat-pills" id="catNavPills" aria-label="Kategorien und Bereiche">
+              <a href="#cat1" class="qr-cat-pill is-active" data-nav-target="cat1">Pancakes</a>
+              <a href="#cat2" class="qr-cat-pill" data-nav-target="cat2">Snacks &amp; Kiosk</a>
+              <a href="#cat3" class="qr-cat-pill" data-nav-target="cat3">Heiße Getränke</a>
+              <a href="#cat4" class="qr-cat-pill" data-nav-target="cat4">Protein &amp; Smoothies</a>
+              <a href="#cat5" class="qr-cat-pill" data-nav-target="cat5">Softdrinks &amp; Säfte</a>
+              <a href="#cat6" class="qr-cat-pill" data-nav-target="cat6">Speisen &amp; Fingerfood</a>
+              <a href="#cat7" class="qr-cat-pill" data-nav-target="cat7">Alkoholische Getränke</a>
+              <a href="#service" class="qr-cat-pill" data-nav-target="service">Service</a>
+              <a href="#kontakt" class="qr-cat-pill" data-nav-target="kontakt">Kontakt</a>
+              <a href="#impressum" class="qr-cat-pill" data-nav-target="impressum">Impressum</a>
+            </nav>
+
+            <div class="qr-search-row">
+              <div class="qr-search-wrap">
+                <svg class="qr-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                <input
+                  type="search"
+                  id="menuSearchInput"
+                  class="qr-search-input"
+                  placeholder="Suche z. B. Mini-Pancakes, Chocomel, Red Bull, Pizza, Çay …"
+                  autocomplete="off"
+                  aria-label="Speisekarte durchsuchen"
+                >
+                <button type="button" id="menuSearchClear" class="qr-search-clear" aria-label="Suche leeren" hidden>×</button>
+              </div>
+              <span class="qr-search-count tabular-num" id="menuSearchCount">89 Artikel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="qr-menu-column" id="menuCategoriesRoot">
+          <!-- Dynamically populated from js/menu-data.js (all 7 categories & 89 items) -->
+        </div>
+      </div>
+
+      <!-- Mobile Sheet Dimmed Backdrop -->
+      <div class="qr-cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+
+      <!-- Sticky Desktop Cart Studio / Mobile Bottom Sheet -->
+      <aside class="qr-cart-aside" id="cartAside" aria-label="Warenkorb und Tischbestellung">
+        <div class="qr-cart-panel glass-surface">
+          <div class="qr-cart-header">
+            <h2 class="qr-cart-title">Warenkorb (<span id="cartCount" class="tabular-num">0</span>)</h2>
+            <div class="qr-cart-header-actions">
+              <button type="button" class="qr-clear-btn" id="cartClearBtn" hidden>Leeren</button>
+              <button type="button" class="qr-sheet-close" id="cartSheetClose" aria-label="Warenkorb schließen">×</button>
+            </div>
+          </div>
+
+          <div class="qr-cart-list" id="cartItemsList" aria-live="polite">
+            <p class="qr-cart-empty">Noch keine Produkte im Warenkorb.</p>
+          </div>
+
+          <div class="qr-cart-total-row">
+            <span class="qr-cart-total-label">Gesamt</span>
+            <strong class="qr-cart-total-val tabular-num" id="cartTotalVal">0,00 €</strong>
+          </div>
+
+          <div class="qr-order-mode-pill">
+            <strong>Bestellart:</strong> Nur Vor-Ort-Bestellung am Tisch
+          </div>
+
+          <form class="qr-form-grid" id="orderForm" novalidate>
+            <div class="qr-field">
+              <label for="orderName" class="qr-field-label">Name</label>
+              <input type="text" id="orderName" class="qr-input" placeholder="Dein Name" autocomplete="given-name">
+            </div>
+
+            <div class="qr-field">
+              <label for="orderTable" class="qr-field-label">Tisch</label>
+              <select id="orderTable" class="qr-select" required>
+                <option value="">Tisch auswählen</option>
+                <!-- Tisch 1–15 populated via JS -->
+              </select>
+            </div>
+
+            <div class="qr-field">
+              <label for="orderNote" class="qr-field-label">Hinweis zur Bestellung</label>
+              <textarea id="orderNote" class="qr-textarea" rows="2" placeholder="z. B. ohne Eis, extra Sauce"></textarea>
+            </div>
+
+            <!-- 🎵 INTEGRATED MUSIKVORSCHLAG (SONG REQUEST) INSIDE ORDERING FLOW -->
+            <div class="qr-music-box" id="musikwunsch">
+              <button type="button" class="qr-music-toggle" id="musicToggleBtn" aria-expanded="false" aria-controls="musicComposerBody">
+                <span class="qr-music-toggle-left">
+                  <span class="qr-music-badge-icon" aria-hidden="true">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                  </span>
+                  <span class="qr-music-toggle-copy">
+                    <strong>Musikvorschlag</strong>
+                    <span id="musicSummarySub">Wünsch dir einen Song für die Lounge</span>
+                  </span>
+                </span>
+                <span class="qr-music-chevron" id="musicTogglePill">+ Song</span>
+              </button>
+
+              <div class="qr-music-body" id="musicComposerBody">
+                <div class="qr-vibe-chips" id="musicVibeChips" role="group" aria-label="Musik-Vibe wählen"></div>
+
+                <div class="qr-field">
+                  <label for="musicSongInput" class="qr-field-label">Song, Artist oder Link</label>
+                  <input
+                    type="text"
+                    id="musicSongInput"
+                    class="qr-input"
+                    placeholder="z. B. Azzi Memo – ... oder Spotify-Link"
+                    autocomplete="off"
+                  >
+                </div>
+
+                <p class="qr-music-hint">
+                  Wird automatisch an deine Tischbestellung angehängt — oder direkt separat an unser Team gesendet.
+                </p>
+
+                <button type="button" class="qr-music-only-btn" id="sendMusicOnlyBtn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+                  <span>Nur Musikvorschlag per WhatsApp senden</span>
+                </button>
+              </div>
+            </div>
+
+            <p class="qr-status-msg" id="orderStatusMsg" role="alert" hidden></p>
+
+            <button type="submit" class="qr-checkout-btn" id="prepareOrderBtn">
+              <span>Vor-Ort-Bestellung über WhatsApp vorbereiten</span>
+            </button>
+          </form>
+
+          <!-- Prepared Order Preview + Direct WhatsApp Launch & 1-Click Copy -->
+          <div class="qr-preview-box" id="orderPreviewBox" hidden>
+            <div class="qr-preview-head">
+              <span>Bestellung bereit</span>
+              <span class="tabular-num" id="orderPreviewId">MR-0000</span>
+            </div>
+            <pre class="qr-preview-text" id="orderPreviewText"></pre>
+            <div class="qr-preview-actions">
+              <a href="https://wa.me/4915212648876" target="_blank" rel="noopener noreferrer" class="qr-wa-launch-btn" id="orderWaLink">
+                In WhatsApp absenden →
+              </a>
+              <button type="button" class="copy-btn" id="copyOrderTextBtn">Kopieren</button>
+            </div>
+          </div>
+
+          <p class="qr-privacy-note">
+            Datenschutzhinweis: Es werden keine Kundendaten auf dieser Website gespeichert. Die Bestellung wird über WhatsApp an die offizielle Moonrock’s-Nummer übermittelt.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SERVICE SECTION (#service) -->
+    <section class="qr-sub-section" id="service">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title neon-heading">Service &amp; Lounge</h2>
+          <p class="section-desc">
+            Ohne Wartezeit an der Theke bestellen, Musik wünschen und den Abend entspannt genießen.
+          </p>
+        </div>
+
+        <div class="qr-service-grid">
+          <article class="qr-service-card glass-surface reveal">
+            <span class="qr-service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </span>
+            <h3>Vor-Ort-Tischbestellung</h3>
+            <p>Einfach Tisch 1–15 auswählen, Produkte in den Warenkorb legen und per WhatsApp direkt an die Bar senden.</p>
+          </article>
+
+          <article class="qr-service-card glass-surface reveal">
+            <span class="qr-service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+            </span>
+            <h3>Musikvorschlag vom Tisch</h3>
+            <p>Lieblingssong oder Vibe direkt bei deiner Bestellung mitgeben — wir bringen deinen Sound auf die Anlage.</p>
+          </article>
+
+          <article class="qr-service-card glass-surface reveal">
+            <span class="qr-service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"></path><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path><line x1="6" y1="2" x2="6" y2="4"></line><line x1="10" y1="2" x2="10" y2="4"></line><line x1="14" y1="2" x2="14" y2="4"></line></svg>
+            </span>
+            <h3>Frisch zubereitet</h3>
+            <p>Warme Mini-Pancakes mit 10 Toppings, Siebträger-Espresso, türkischer Çay, Smoothies und knuspriges Fingerfood.</p>
+          </article>
+
+          <article class="qr-service-card glass-surface reveal">
+            <span class="qr-service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><line x1="15" y1="13" x2="15.01" y2="13"></line><line x1="18" y1="11" x2="18.01" y2="11"></line><rect x="2" y="6" width="20" height="12" rx="2"></rect></svg>
+            </span>
+            <h3>PS5, FUN4FOUR &amp; Darts</h3>
+            <p>Gaming auf PS5 (EA FC &amp; UFC 5), FUN4FOUR Spieletisch, elektronisches Dartboard, Boxer-Automat &amp; Live-Fußball.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT & GOOGLE MAPS SECTION (#kontakt) -->
+    <section class="qr-sub-section" id="kontakt">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title neon-heading">Kontakt &amp; Standort</h2>
+          <p class="section-desc">
+            Lamboystraße 18, 63452 Hanau — täglich ab 15:00 Uhr für dich geöffnet.
+          </p>
+        </div>
+
+        <div class="location-grid glass-surface reveal">
+          <div class="location-info">
+            <div class="address-box">
+              <address style="font-style: normal;">
+                <strong class="address-main">Lamboystraße 18, 63452 Hanau</strong>
+                <span class="address-sub">Hanau-Lamboy · Hessen · Plus Code 4WRJ+J3</span>
+              </address>
+              <button type="button" class="copy-btn" id="copyAddressBtn" data-copy="Lamboystraße 18, 63452 Hanau">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span>Kopieren</span>
+              </button>
+            </div>
+
+            <div class="hours-box">
+              <strong class="hours-box-title">Öffnungszeiten</strong>
+              <dl class="hours-list">
+                <div class="hours-row" data-days="0,1,2,3,4">
+                  <dt>Sonntag – Donnerstag</dt>
+                  <dd>15:00 – 02:00</dd>
+                </div>
+                <div class="hours-row" data-days="5,6">
+                  <dt>Freitag &amp; Samstag</dt>
+                  <dd>15:00 – 04:00</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="contact-line">
+              <div>
+                <span class="contact-line-label">WhatsApp &amp; Telefon</span>
+                <a href="tel:+4915212648876" class="contact-phone-link tabular-num">+49 1521 2648876</a>
+              </div>
+              <a href="https://wa.me/4915212648876" target="_blank" rel="noopener noreferrer" class="btn-glass btn-sm btn-glass-neon">WhatsApp</a>
+            </div>
+
+            <div class="location-actions">
+              <a href="https://maps.app.goo.gl/CaJfAu2ADyLgaD656" target="_blank" rel="noopener noreferrer" class="btn-glass btn-glass-neon">
+                <img src="../assets/icons/google-maps.png?v=20261220d" alt="" width="20" height="20" class="brand-icon-md">
+                <span>Route in Google Maps</span>
+              </a>
+              <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer" class="btn-glass">
+                <img src="../assets/icons/instagram.png?v=20261220d" alt="" width="20" height="20" class="brand-icon-md">
+                <span>@moonrockshanau</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="location-map-wrap">
+            <iframe
+              title="Moonrock's Hanau — Lamboystraße 18, 63452 Hanau auf Google Maps"
+              src="https://maps.google.com/maps?q=Moonrocks+Hanau,+Lamboystra%C3%9Fe+18,+63452+Hanau&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <div class="map-neon-veil" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPRESSUM & DATENSCHUTZ (#impressum) -->
+    <section class="qr-sub-section" id="impressum">
+      <div class="container">
+        <div class="qr-legal-grid">
+          <article class="qr-legal-card glass-surface reveal">
+            <h3 class="neon-heading">Impressum</h3>
+            <p><strong>Moonrock's Hanau</strong><br>Smoke ’n Chill Lounge &amp; Café<br>Lamboystraße 18, 63452 Hanau, Deutschland</p>
+            <p>Telefon / WhatsApp: <a href="tel:+4915212648876">+49 1521 2648876</a><br>Instagram: <a href="https://www.instagram.com/moonrockshanau/" target="_blank" rel="noopener noreferrer">@moonrockshanau</a></p>
+            <p>Alle Preise inkl. gesetzlicher MwSt. Änderungen und Irrtümer vorbehalten.</p>
+          </article>
+
+          <article class="qr-legal-card glass-surface reveal" id="datenschutz">
+            <h3 class="neon-heading">Datenschutzhinweis</h3>
+            <p>Auf dieser digitalen Speisekarte werden keine personenbezogenen Kundendaten oder Besucherprofile serverseitig gespeichert. Es kommen keine Tracking-Cookies zum Einsatz.</p>
+            <p>Die Auswahl im Warenkorb verbleibt ausschließlich lokal in deinem Browser. Erst wenn du aktiv auf „In WhatsApp absenden“ klickst, wird dein vorbereiteter Bestelltext über WhatsApp an die offizielle Moonrock’s-Nummer (+49 1521 2648876) geöffnet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <div class="footer-legal">
+        <span>© <span id="yearNow">2026</span> Moonrock's Hanau</span>
+        <a href="../" class="legal-link">Startseite</a>
+        <a href="#impressum" class="legal-link">Impressum</a>
+        <a href="#datenschutz" class="legal-link">Datenschutz</a>
+      </div>
+      <div class="footer-credit">
+        <a href="https://www.naser-solutions.de/" target="_blank" rel="noopener noreferrer" class="naser-credit-pill" aria-label="Website by Naser Solutions">
+          <img src="../assets/icons/naser-mark.png?v=20261220d" alt="" width="20" height="20" class="naser-mark-icon">
+          <span class="naser-credit-label">Website by</span>
+          <strong class="naser-credit-name">Naser Solutions</strong>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE FLOATING BOTTOM CART & MUSIC DOCK (< 1120px) -->
+  <div class="qr-mobile-dock" id="mobileCartDock" aria-label="Warenkorb-Schnellzugriff">
+    <div class="qr-dock-summary">
+      <strong>Warenkorb (<span id="dockCartCount" class="tabular-num">0</span>)</strong>
+      <span id="dockCartTotal" class="tabular-num">0,00 €</span>
+    </div>
+    <div class="qr-dock-actions">
+      <button type="button" class="qr-dock-music-btn" id="dockMusicBtn" aria-label="Musikvorschlag öffnen" title="Musikvorschlag">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+      </button>
+      <button type="button" class="qr-dock-open-btn" id="dockOpenCartBtn">
+        Bestellen
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/menu-data.js?v=20261222b" defer></script>
+  <script src="../js/menu-page.js?v=20261222b" defer></script>
+</body>
+</html>

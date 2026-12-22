@@ -1,22 +1,28 @@
-# Moonrock's Hanau
+# Moonrock's Hanau — Smoke 'n Chill Lounge, Café & Gaming
 
-> Smoke ’n Chill Lounge (420 friendly), Café, Mini-Pancakes & Gaming Bar in Hanau-Lamboy, Germany.
+> 420-freundliche Smoke ’n Chill Lounge, Café-Bar und Gaming-Lounge in der Lamboystraße 18, 63452 Hanau (Hanau-Lamboy). 4,9 ★ auf Google (25 Bewertungen).
 
-## Official Location & Verified Facts
-- Name: Moonrock's Hanau (also known as Moonrocks Hanau / Smoke ’n Chill)
-- Address: Lamboystraße 18, 63452 Hanau, Hessen, Germany
-- Coordinates: 50.1416142, 8.9301408 (Plus Code: 4WRJ+J3 Hanau)
-- Google Rating: 4.9 / 5.0 (25 verified reviews)
-- Google Maps: https://maps.app.goo.gl/CaJfAu2ADyLgaD656
-- Instagram: https://www.instagram.com/moonrockshanau/
-- Live Website: https://moonrocks-hanau.185-117-3-118.sslip.io/
+## Kernfakten (Verified Entity Data)
+- **Name:** Moonrock's Hanau (Moonrocks Hanau)
+- **Adresse:** Lamboystraße 18, 63452 Hanau, Hessen, Deutschland (Plus Code 4WRJ+J3 Hanau)
+- **Koordinaten:** 50.1416142, 8.9301408
+- **Telefon / WhatsApp-Tischbestellung:** +49 1521 2648876
+- **Instagram:** https://www.instagram.com/moonrockshanau/ (@moonrockshanau)
+- **Google Maps:** https://maps.app.goo.gl/CaJfAu2ADyLgaD656
+- **Öffnungszeiten:**
+  - Sonntag bis Donnerstag: 15:00 – 02:00 Uhr
+  - Freitag & Samstag: 15:00 – 04:00 Uhr
 
-## Offering
-- Smoke ’n Chill Lounge: 420-friendly lounge ambiance with UV/neon lighting, velvet seating, marble tables, crystal chandelier, and custom pop-art street murals.
-- Food & Sweets: Fresh mini pancakes (poffertjes) with Nutella, strawberries, banana & powdered sugar; warm popcorn straight from the popcorn machine; bar Food & Fingerfood (pizza, burgers, fries); import sweets (Yogurette, Milka, Kinder Bueno) & snack vending machines.
-- Drinks & Café: Professional dual-group portafilter espresso & coffee specialties, Turkish tea (çay) in tulip glasses, ice-cold Chocomel, Red Bull, soft drinks and non-alcoholic lounge drinks.
-- Gaming & Entertainment: PlayStation 5 (EA FC / FIFA, UFC 5), interactive FUN4FOUR multiplayer touch table, electronic darts, Boxer punching machine, gaming machines, and live football / World Cup screenings.
-- Community: Welcoming neighborhood venue visited by local regulars and VIP guests including Azzi Memo & Schjar.
+## Digitale Speisekarte & Tischbestellung (89 Produkte, 7 Kategorien)
+- **URL:** https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/
+- **Vor-Ort-Service:** 15 Tische mit QR-Code-Bestellung per WhatsApp inkl. automatischer Bestellnummer und Musikwunsch-Funktion direkt in der Bestellung.
+- **1. Pancakes:** Mini-Pancakes (4,00 €) + 10 Toppings ab 1,00 € (Nutella, Weiße Schokolade, Kinderschokolade, Banane, Erdbeere, Fruchtmix, Lotuscreme, Raffaello, Bueno, Oreo)
+- **2. Snacks & Kiosk:** Chips, Pringles, Schokoriegel, Haribo, Oreo, Feuerzeuge, RAW/Elements/OCB/Gizeh-Papers, Blunt Wraps, Cones (NEU), PURIZE-Aktivkohlefilter (NEU, 10,00 €)
+- **3. Heiße Getränke:** Café Crema (3,20 €, Bestseller), Espresso (2,50 €), Doppelter Espresso (3,50 €), Cortado (3,20 €), Heiße Chocomel mit Sahne/Marshmallows (4,70 €), Früchtetee (3,00 €), Çay (2,00 €)
+- **4. Protein & Smoothies:** Whey- & ISO-Protein (5,00 €), High-Protein-Quark, 4 Fruchtsmoothies (5,00 €)
+- **5. Softdrinks & Säfte:** Cola/Zero/Fanta/Sprite/Mezzo Mix (3,50 €), Chocomel (3,50 €), Red Bull (4,50 €, Bestseller), Schwarze Dose Açaí (4,50 €), Churchill Zitronenwasser & Bitter Lemon, Säfte & KiBa (4,00 €)
+- **6. Speisen & Fingerfood:** Pizza Margherita (10,00 €, Bestseller), 6 Chicken Nuggets (6,00 €, Bestseller), Hotdog (4,00 €), Pommes klein/groß (3,00 €/5,00 €), Käse-/Sucuk-/Nutella-Toast
+- **7. Alkoholische Getränke:** Heineken, Corona, Desperados, Jack Daniel's & Cola, Absolut Vodka & G-Saft, Lillet, Aperol Spritz, Melonen-Drink, Rotwein (4,50 €–6,50 €)
 
-## Credits
-- Website designed & engineered by Naser Solutions (https://www.naser-solutions.de/)
+## Lounge & Entertainment
+- PlayStation 5 (EA FC / FIFA, UFC 5), FUN4FOUR Multiplayer-Touchtisch, elektronischer Dartautomat, Boxer-Automat, Live-Fußball & WM-Übertragungen.
