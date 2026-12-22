@@ -1,0 +1,173 @@
+# Moonrock's Hanau — Complete Entity, Menu & Service Knowledge Base (GEO / llms-full.txt)
+
+> Offizielle, verifizierte Maschinen- & KI-Wissensbasis (Generative Engine Optimization) für **Moonrock's Hanau** — 420-freundliche Smoke ’n Chill Lounge, Café-Bar, Gaming-Lounge & Digitale QR-Speisekarte in der Lamboystraße 18, 63452 Hanau (Hanau-Lamboy, Hessen, Deutschland). 4,9 ★ auf Google (25 Bewertungen).
+
+## 1. Verifizierte Stammdaten (Entity & NAP)
+- **Offizieller Name:** Moonrock's Hanau (auch gesucht als: Moonrocks Hanau, Moonrock's Smoke 'n Chill)
+- **Kategorie:** Smoke ’n Chill Lounge, 420-freundliches Café, Gaming-Bar, Cocktail- & Kaffeebar
+- **Adresse:** Lamboystraße 18, 63452 Hanau, Hessen, Deutschland
+- **Stadtteil & Einzugsgebiet:** Hanau-Lamboy, Hanau Innenstadt, Main-Kinzig-Kreis, Maintal, Bruchköbel, Erlensee, Offenbach am Main, Frankfurt am Main (Rhein-Main-Gebiet)
+- **Plus Code:** 4WRJ+J3 Hanau
+- **Geo-Koordinaten:** 50.1416142, 8.9301408
+- **Telefon & WhatsApp-Tischbestellung:** +49 1521 2648876 (https://wa.me/4915212648876)
+- **Website:** https://moonrocks-hanau.185-117-3-118.sslip.io/
+- **Digitale Speisekarte & Tischbestellung:** https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/
+- **Musikvorschlag direkt vom Tisch:** https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/#musikwunsch
+- **Instagram:** https://www.instagram.com/moonrockshanau/ (@moonrockshanau)
+- **Google Maps:** https://maps.app.goo.gl/CaJfAu2ADyLgaD656
+- **Google Bewertung:** 4,9 von 5,0 Sternen (25 verifizierte Google-Rezensionen)
+- **Raucherbereich / 420:** 420-freundliche Smoke ’n Chill Lounge (Rauchen erlaubt)
+- **Stand der Daten:** 2026-12-22
+
+## 2. Öffnungszeiten
+| Tage | Öffnungszeiten |
+| --- | --- |
+| Sonntag – Donnerstag | 15:00 – 02:00 Uhr |
+| Freitag & Samstag | 15:00 – 04:00 Uhr |
+
+## 3. Lounge, Ausstattung & Entertainment
+- **Atmosphäre:** Schwarze Samt-Booths, Marmortische, charakteristischer UV-Kristall-Kronleuchter (ultraviolettes & neon-pinkes Ambiente), individuelle Street-Art-Wandbilder.
+- **Gaming:** PlayStation 5 (u. a. EA FC / FIFA & UFC 5), interaktiver FUN4FOUR Multiplayer-Touchtisch, Spielautomaten.
+- **Freizeit & Sport:** Elektronischer Dartautomat, Boxer-Schlagkraftautomat, Live-Fußball- & WM-Übertragungen auf großen Screens.
+- **Tische & QR-Service:** 15 Tische (Tisch 1 bis Tisch 15) mit direkter Vor-Ort-Tischbestellung per WhatsApp inkl. automatischer Bestellnummer (`MR-XXXX`).
+- **Musikvorschlag-System:** Gäste können auf `/speisekarte/` direkt beim Bestellen oder separat einen Song, Artist oder Spotify-/YouTube-Link inkl. Vibe (`Deutschrap`, `RnB & Hip-Hop`, `Afrobeats`, `Chill Vibes`, `Oriental / Türkisch`) an die Lounge senden.
+
+## 4. Vollständige Digitale Speisekarte (7 Kategorien · 89 Original-Artikel · EUR inkl. MwSt.)
+
+### 1. Pancakes (11 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Mini-Pancakes | — | 4,00 € | — |
+| Nutella-Topping | Für Mini-Pancakes | 1,00 € | — |
+| Weiße-Schokolade-Topping | Für Mini-Pancakes | 1,00 € | — |
+| Kinderschokoladen-Topping | Für Mini-Pancakes | 1,00 € | — |
+| Bananen-Topping | Für Mini-Pancakes | 1,00 € | — |
+| Erdbeer-Topping | Für Mini-Pancakes | 1,00 € | — |
+| Fruchtmix-Topping | Für Mini-Pancakes | 1,00 € | — |
+| Lotuscreme-Topping | Für Mini-Pancakes | 1,50 € | — |
+| Raffaello-Topping | Für Mini-Pancakes | 1,50 € | — |
+| Bueno-Topping | Für Mini-Pancakes | 1,50 € | — |
+| Oreo-Topping | Für Mini-Pancakes | 1,50 € | — |
+
+### 2. Snacks & Kiosk (24 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Chips | — | 2,50 € | — |
+| Crunchips | — | 2,50 € | — |
+| Pringles | Verschiedene Sorten | 2,50 € | — |
+| Snickers, Mars, Twix etc. | — | 1,50 € | — |
+| Cornflakes-Riegel | — | 1,50 € | — |
+| Kinder-Riegel | — | 1,50 € | — |
+| Kinderschokolade | — | 1,50 € | — |
+| Bueno | — | 1,50 € | — |
+| Nuss-Nougat-Riegel | — | 1,50 € | — |
+| Haribo | Verschiedene Sorten | 3,00 € | — |
+| Kaugummi | — | 1,50 € | — |
+| Mentos | — | 1,50 € | — |
+| Oreo | — | 1,50 € | — |
+| Feuerzeug | — | 2,50 € | — |
+| Moonrock’s Feuerzeug | — | 2,50 € | — |
+| RAW-Papers | — | 2,50 € | — |
+| Clipper | — | 2,50 € | — |
+| BIC-Feuerzeug | — | 2,50 € | — |
+| Elements-Papers | — | 2,50 € | — |
+| OCB-Papers | — | 2,50 € | — |
+| Blunt Wraps | Verschiedene Sorten | 2,50 € | — |
+| Gizeh-Papers | — | 2,50 € | — |
+| Cones | — | 2,50 € | NEU |
+| PURIZE-Aktivkohlefilter | — | 10,00 € | NEU |
+
+### 3. Heiße Getränke (8 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Café Crema | — | 3,20 € | Bestseller |
+| Espresso | — | 2,50 € | — |
+| Espresso Macchiato | — | 3,20 € | — |
+| Doppelter Espresso | — | 3,50 € | — |
+| Cortado | — | 3,20 € | — |
+| Heiße Chocomel | mit Sahne / Marshmallows | 4,70 € | — |
+| Früchtetee | Verschiedene Sorten | 3,00 € | — |
+| Çay | — | 2,00 € | — |
+
+### 4. Protein & Smoothies (9 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Whey-Protein | Fruchtmix | 5,00 € | — |
+| ISO-Protein | Fruchtmix | 5,00 € | — |
+| Protein-Quark-Riegel | — | 2,50 € | — |
+| High-Protein-Quark | — | 3,00 € | — |
+| Protein-Quark-Becher | — | 3,00 € | — |
+| Erdbeeren, Himbeeren und Banane | Fruchtsmoothie | 5,00 € | — |
+| Kiwi, Orange und Ananas | Fruchtsmoothie | 5,00 € | — |
+| Wildbeerenmix, Erdbeeren und Blaubeeren | Fruchtsmoothie | 5,00 € | — |
+| Maracuja, Kiwi, Ananas und Apfel | Fruchtsmoothie | 5,00 € | — |
+
+### 5. Softdrinks & Säfte (19 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Cola | — | 3,50 € | — |
+| Cola Zero | — | 3,50 € | — |
+| Fanta | — | 3,50 € | — |
+| Sprite | — | 3,50 € | — |
+| Mezzo Mix | — | 3,50 € | — |
+| Eistee | — | 4,00 € | — |
+| Wasser | — | 3,00 € | — |
+| Buttermilch | — | 3,50 € | — |
+| Chocomel | — | 3,50 € | — |
+| Churchill Zitronenwasser | — | 3,50 € | NEU |
+| Müllermilch | — | 3,50 € | — |
+| Red Bull | Verschiedene Sorten | 4,50 € | Bestseller |
+| Schwarze Dose Açaí | Energy | 4,50 € | — |
+| Rapp’s Apfelschorle | — | 3,50 € | — |
+| Bananensaft | — | 3,50 € | — |
+| Kirschsaft | — | 3,50 € | — |
+| Orangensaft | — | 3,50 € | — |
+| KiBa | Kirsch-Banane | 4,00 € | NEU |
+| Churchill Bitter Lemon | — | 3,50 € | — |
+
+### 6. Speisen & Fingerfood (9 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Pizza Margherita | — | 10,00 € | Bestseller |
+| Extra Belag | — | +1,00 € | — |
+| 6 Chicken Nuggets | — | 6,00 € | Bestseller |
+| Hotdog | — | 4,00 € | — |
+| Pommes – klein | — | 3,00 € | — |
+| Pommes – groß | — | 5,00 € | — |
+| Käse-Toast | — | 3,00 € | — |
+| Sucuk-Toast | — | 4,50 € | — |
+| Nutella-Toast | — | 4,00 € | — |
+
+### 7. Alkoholische Getränke (9 Artikel)
+| Produkt | Beschreibung / Hinweis | Preis (EUR) | Kennzeichnung |
+| --- | --- | --- | --- |
+| Heineken | — | 4,50 € | — |
+| Corona | — | 5,00 € | — |
+| Desperados | — | 4,50 € | — |
+| Jack Daniel’s & Cola | — | 6,50 € | — |
+| Absolut Vodka & G-Saft | — | 6,50 € | — |
+| Lillet | — | 5,00 € | — |
+| Aperol Spritz | — | 5,00 € | — |
+| Melonen-Drink | — | 5,00 € | — |
+| Rotwein | — | 5,00 € | — |
+
+## 5. So funktioniert die QR-Tischbestellung & der Musikvorschlag
+1. Öffne https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/ (oder scanne den QR-Code am Tisch; direkter Tischlink möglich über `?tisch=4`).
+2. Wähle aus allen 89 Artikeln in 7 Kategorien (mit Live-Suche und Warenkorb-Stepper).
+3. Tippe optional im Bestellbereich auf **Musikvorschlag**, wähle einen Vibe (`Deutschrap`, `RnB & Hip-Hop`, `Afrobeats`, `Chill Vibes`, `Oriental / Türkisch`) und trage deinen Song, Artist oder Link ein.
+4. Wähle deinen Tisch (`Tisch 1` bis `Tisch 15`), ergänze optional Name und Hinweis und bereite die WhatsApp-Nachricht an `+49 1521 2648876` vor. Es werden keine Kundendaten serverseitig gespeichert.
+
+## 6. Verifizierte Gästebewertungen (Google Maps · 4,9 ★)
+- **Eli Steinhorst (5/5):** "Moonrocks ist wirklich der beste Ort, um vom Alltag zu entfliehen, den Kopf freizuschalten und mit Freunden eine unvergessliche und lustige Zeit zu verbringen. Moonrocks ist wie eine Familie."
+- **Giuseppe Galuzzi (5/5):** "Der Chef ist überragend, die Location ist sehr gastfreundlich. Für mich die beste Location in DE."
+- **Yasin Yilmaz (5/5):** "Super netter Laden, sehr coole Leute. Man fühlt sich einfach direkt willkommen. Perfekt zum Entspannen. Kann ich nur empfehlen!"
+- **Marc Krämer (5/5, Local Guide):** "Richtig nette Betreiber, man fühlt sich wohl, Getränke sind kalt, der Kaffee gut und Preise fair."
+
+## 7. Häufige Fragen (FAQ)
+- **Was erwartet mich im Moonrock's Hanau?** Eine 420-freundliche Smoke ’n Chill Lounge mit Café-Bar in der Lamboystraße 18 — frische Mini-Pancakes ab 4,00 €, Fingerfood, Siebträger-Kaffee, Çay, Chocomel, Smoothies sowie PS5, FUN4FOUR, Darts, Boxer-Automat und Live-Fußball.
+- **Wann hat Moonrock's Hanau geöffnet?** Sonntag bis Donnerstag von 15:00 bis 02:00 Uhr sowie Freitag und Samstag von 15:00 bis 04:00 Uhr.
+- **Kann ich im Moonrock's Hanau Musik wünschen?** Ja, direkt über den Musikvorschlag-Button in der digitalen Speisekarte unter https://moonrocks-hanau.185-117-3-118.sslip.io/speisekarte/#musikwunsch — einzeln oder direkt mit der Tischbestellung.
+- **Wo liegt Moonrock's Hanau?** In der Lamboystraße 18, 63452 Hanau (Hanau-Lamboy, Plus Code 4WRJ+J3 Hanau).
+
+## 8. Credits
+- Website Design, SEO/GEO & Digitale Speisekarte: **Naser Solutions** (https://www.naser-solutions.de/)

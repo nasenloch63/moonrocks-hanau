@@ -1,6 +1,31 @@
+# Moonrock's Hanau — Search, Social Preview & AI/GEO Crawler Policy
+# AI Knowledge Base: https://moonrocks-hanau.185-117-3-118.sslip.io/llms.txt
+# Full Menu & Entity Data: https://moonrocks-hanau.185-117-3-118.sslip.io/llms-full.txt
+
 User-agent: *
 Allow: /
 
+# Search Engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Social Link Preview Crawlers (WhatsApp, Instagram, Facebook, X/Twitter, Telegram, iMessage)
+User-agent: WhatsApp
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# Generative Engine & AI Search Bots (GEO)
 User-agent: GPTBot
 Allow: /
 
@@ -16,7 +41,16 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://moonrocks-hanau.185-117-3-118.sslip.io/sitemap.xml

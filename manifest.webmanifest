@@ -1,0 +1,44 @@
+{
+  "name": "Moonrock's Hanau — Smoke ’n Chill Lounge & Speisekarte",
+  "short_name": "Moonrock's",
+  "description": "420-freundliche Smoke ’n Chill Lounge, Café, Gaming-Bar & digitale QR-Speisekarte (89 Artikel, Tisch 1–15 & Musikvorschlag) in der Lamboystraße 18, 63452 Hanau.",
+  "lang": "de-DE",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07050C",
+  "theme_color": "#07050C",
+  "categories": ["food", "lifestyle", "entertainment"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Digitale Speisekarte",
+      "short_name": "Speisekarte",
+      "description": "Alle 89 Produkte direkt am Tisch bestellen",
+      "url": "/speisekarte/",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Musikvorschlag senden",
+      "short_name": "Musikwunsch",
+      "description": "Song oder Vibe für die Lounge vorschlagen",
+      "url": "/speisekarte/#musikwunsch",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
